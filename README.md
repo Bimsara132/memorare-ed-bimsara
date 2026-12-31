@@ -13,7 +13,7 @@
   <a href="https://memorare.ai/" target="_blank">
     <img src="https://img.shields.io/badge/website-memorare.ai-4F8DF8?style=flat-square" alt="Website" />
   </a>
-  <a href="https://ed.memorare.ai/#pricing" target="_blank">
+  <a href="https://memorare.ai/#pricing" target="_blank">
     <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-6D8BFF?style=flat-square" alt="Pricing and plans" />
   </a>
 </p>
@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://ed.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore memorare ed</a>
-  <a href="https://ed.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
+  <a href="https://memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
 </p>
 
 > Launch your AI-supercharged academy, full of must-have on-demand or live courses. Multiply your income. Monetize your teaching skills worldwide.
@@ -61,7 +61,7 @@ Describe what you want to teach; Ed helps generate **lessons, quizzes, and resou
 - **💳 Built-in payments:** Checkout designed for course sales—secure and ready for global learners.
 - **🌍 Sell worldwide:** Monetize teaching skills and grow academy revenue.
 - **📚 School workspace:** Home, courses, manage courses, embed, configure, earnings, and users.
-- **💳 Billing:** Shared **memorare wallet** across memorare apps — **[Pricing & plans](https://ed.memorare.ai/#pricing)**.
+- **💳 Billing:** Shared **memorare wallet** across memorare apps — **[Pricing & plans](https://memorare.ai/#pricing)**.
 
 Learn more on **[ed.memorare.ai](https://ed.memorare.ai/)** and the broader **[memorare.ai](https://memorare.ai/)** ecosystem.
 
@@ -113,7 +113,7 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
 
 <p align="center" style="color:#616a76;">
   <strong style="color:#0058cc;">Start building with memorare ed</strong><br />
-  <a href="https://ed.memorare.ai/#pricing" style="color:#0058cc;">ed.memorare.ai/#pricing</a>
+  <a href="https://memorare.ai/#pricing" style="color:#0058cc;">memorare.ai/#pricing</a>
 </p>
 
 <table align="center" cellpadding="14" cellspacing="0" style="border-collapse:collapse; max-width:980px; width:100%;">
@@ -155,10 +155,10 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
         <a href="https://ed.memorare.ai/" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://ed.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
+        <a href="https://memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://lms.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
+        <a href="https://memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
         <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Contact us</a>
@@ -168,7 +168,7 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
 </table>
 
 <p align="center">
-  <a href="https://ed.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">View all pricing on platform</a>
+  <a href="https://memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">View all pricing on platform</a>
 </p>
 
 ---
@@ -205,6 +205,6 @@ Questions about pilots, enterprise, or partnerships — **[Contact](https://memo
   <a href="https://memorare.ai/">About</a> ·
   <a href="https://memorare.ai/contact">Contact</a><br /><br />
   <a href="https://ed.memorare.ai/">Explore memorare ed</a> ·
-  <a href="https://ed.memorare.ai/#pricing">Pricing &amp; plans</a> ·
+  <a href="https://memorare.ai/#pricing">Pricing &amp; plans</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>
