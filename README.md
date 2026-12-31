@@ -1,19 +1,19 @@
 <a name="readme-top"></a>
 
 <h2 align="center">
-  <a href="https://ed.memorare.ai/">
+  <a href="https://ed.memorare.ai/" target="_blank" rel="noopener noreferrer">
     <img width="50%" src="images/memorare-ed-wordmark.png" alt="memorare ed" />
   </a>
 </h2>
 
 <p align="center">
-  <a href="https://ed.memorare.ai/" target="_blank">
+  <a href="https://ed.memorare.ai/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/platform-ed.memorare.ai-38A1E5?style=flat-square" alt="Platform" />
   </a>
-  <a href="https://memorare.ai/" target="_blank">
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/website-memorare.ai-4F8DF8?style=flat-square" alt="Website" />
   </a>
-  <a href="https://memorare.ai/#pricing" target="_blank">
+  <a href="https://memorare.ai/#pricing" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-6D8BFF?style=flat-square" alt="Pricing and plans" />
   </a>
 </p>
@@ -21,13 +21,13 @@
 <h1 align="center">Effortlessly Generate and Sell Impactful Courses</h1>
 
 <p align="center">
-  <a href="https://ed.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore memorare ed</a>
-  <a href="https://memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
+  <a href="https://ed.memorare.ai/" target="_blank" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;" rel="noopener noreferrer">Explore memorare ed</a>
+  <a href="https://memorare.ai/#pricing" target="_blank" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);" rel="noopener noreferrer">Pricing &amp; plans</a>
 </p>
 
 > Launch your AI-supercharged academy, full of must-have on-demand or live courses. Multiply your income. Monetize your teaching skills worldwide.
 
-**[memorare ed](https://ed.memorare.ai/)** from **[memorare.ai](https://memorare.ai/)** — turn expertise into curriculum, publish in a branded school, and sell to learners globally.
+**<a href="https://ed.memorare.ai/" target="_blank" rel="noopener noreferrer">memorare ed</a>** from **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>** — turn expertise into curriculum, publish in a branded school, and sell to learners globally.
 
 > [!TIP]
 > Try it in the browser — no install required:
@@ -61,9 +61,9 @@ Describe what you want to teach; Ed helps generate **lessons, quizzes, and resou
 - **💳 Built-in payments:** Checkout designed for course sales—secure and ready for global learners.
 - **🌍 Sell worldwide:** Monetize teaching skills and grow academy revenue.
 - **📚 School workspace:** Home, courses, manage courses, embed, configure, earnings, and users.
-- **💳 Billing:** Shared **memorare wallet** across memorare apps — **[Pricing & plans](https://memorare.ai/#pricing)**.
+- **💳 Billing:** Shared **memorare wallet** across memorare apps — **<a href="https://memorare.ai/#pricing" target="_blank" rel="noopener noreferrer">Pricing & plans</a>**.
 
-Learn more on **[ed.memorare.ai](https://ed.memorare.ai/)** and the broader **[memorare.ai](https://memorare.ai/)** ecosystem.
+Learn more on **<a href="https://ed.memorare.ai/" target="_blank" rel="noopener noreferrer">ed.memorare.ai</a>** and the broader **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>** ecosystem.
 
 ---
 
@@ -81,7 +81,7 @@ Learn more on **[ed.memorare.ai](https://ed.memorare.ai/)** and the broader **[m
 
 ## Access memorare ed
 
-- **Web** — Full memorare ed at **[ed.memorare.ai](https://ed.memorare.ai/)**
+- **Web** — Full memorare ed at **<a href="https://ed.memorare.ai/" target="_blank" rel="noopener noreferrer">ed.memorare.ai</a>**
 - **School setup** — School details at launch; skip and customize later
 - **Payments** — Revenue collection with checkout built for courses
 
@@ -100,10 +100,10 @@ The full product on **ed.memorare.ai** — start with Free exploration, create c
 
 #### Enterprise
 
-Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise** below and **[contact](https://memorare.ai/contact)**.
+Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise** below and **<a href="https://memorare.ai/contact" target="_blank" rel="noopener noreferrer">contact</a>**.
 
 > [!TIP]  
-> **Try memorare ed for free** — visit **[ed.memorare.ai](https://ed.memorare.ai/)** for full access on the Free tier.
+> **Try memorare ed for free** — visit **<a href="https://ed.memorare.ai/" target="_blank" rel="noopener noreferrer">ed.memorare.ai</a>** for full access on the Free tier.
 
 ---
 
@@ -113,7 +113,7 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
 
 <p align="center" style="color:#616a76;">
   <strong style="color:#0058cc;">Start building with memorare ed</strong><br />
-  <a href="https://memorare.ai/#pricing" style="color:#0058cc;">memorare.ai/#pricing</a>
+  <a href="https://memorare.ai/#pricing" target="_blank" style="color:#0058cc;" rel="noopener noreferrer">memorare.ai/#pricing</a>
 </p>
 
 <table align="center" cellpadding="14" cellspacing="0" style="border-collapse:collapse; max-width:980px; width:100%;">
@@ -152,23 +152,23 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
     </tr>
     <tr style="background:#f5f8ff;">
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://ed.memorare.ai/" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
+        <a href="https://ed.memorare.ai/" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;" rel="noopener noreferrer">Try for free</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
+        <a href="https://memorare.ai/#pricing" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;" rel="noopener noreferrer">Upgrade plan</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
+        <a href="https://memorare.ai/#pricing" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;" rel="noopener noreferrer">Buy credits</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Contact us</a>
+        <a href="https://memorare.ai/contact" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;" rel="noopener noreferrer">Contact us</a>
       </td>
     </tr>
   </tbody>
 </table>
 
 <p align="center">
-  <a href="https://memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">View all pricing on platform</a>
+  <a href="https://memorare.ai/#pricing" target="_blank" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);" rel="noopener noreferrer">View all pricing on platform</a>
 </p>
 
 ---
@@ -194,17 +194,17 @@ Start free to explore course creation and launching your school, or upgrade for 
 
 ## 👪 Community & contact
 
-Questions about pilots, enterprise, or partnerships — **[Contact](https://memorare.ai/contact)** or visit **[memorare.ai](https://memorare.ai/)**.
+Questions about pilots, enterprise, or partnerships — **<a href="https://memorare.ai/contact" target="_blank" rel="noopener noreferrer">Contact</a>** or visit **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>**.
 
 ---
 
 <p align="center">
-  © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
-  <a href="https://memorare.ai/">Terms of Use</a> ·
-  <a href="https://memorare.ai/">Privacy Policy</a> ·
-  <a href="https://memorare.ai/">About</a> ·
-  <a href="https://memorare.ai/contact">Contact</a><br /><br />
-  <a href="https://ed.memorare.ai/">Explore memorare ed</a> ·
-  <a href="https://memorare.ai/#pricing">Pricing &amp; plans</a> ·
+  © 2026 <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">Terms of Use</a> ·
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">Privacy Policy</a> ·
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">About</a> ·
+  <a href="https://memorare.ai/contact" target="_blank" rel="noopener noreferrer">Contact</a><br /><br />
+  <a href="https://ed.memorare.ai/" target="_blank" rel="noopener noreferrer">Explore memorare ed</a> ·
+  <a href="https://memorare.ai/#pricing" target="_blank" rel="noopener noreferrer">Pricing &amp; plans</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>
